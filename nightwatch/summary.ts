@@ -36,7 +36,7 @@ export function renderSummary(
   }
   lines.push("## Current snapshot");
   lines.push("");
-  const names = Object.keys(state).sort();
+  const names = Object.keys(state).sort((a, b) => a.localeCompare(b));
   if (names.length === 0) {
     lines.push("No targets captured yet.");
     lines.push("");
